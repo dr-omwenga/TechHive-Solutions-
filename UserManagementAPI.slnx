@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UserManagementAPI.ClientGenerator/UserManagementAPI.ClientGenerator.csproj" />
+  <Project Path="UserManagementAPI/UserManagementAPI.csproj" />
+</Solution>

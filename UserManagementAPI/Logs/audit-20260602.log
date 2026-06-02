@@ -1,0 +1,70 @@
+2026-06-02 08:29:33.316 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:29:33.446 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:30:11.906 +03:00 [INF] Incoming request: POST /users
+2026-06-02 08:30:12.091 +03:00 [INF] Outgoing response: POST /users -> 409
+2026-06-02 08:30:43.378 +03:00 [INF] Incoming request: POST /users
+2026-06-02 08:30:43.556 +03:00 [INF] Outgoing response: POST /users -> 201
+2026-06-02 08:31:28.362 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:31:28.387 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:31:34.762 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:31:34.789 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:31:37.424 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:31:37.430 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:34:33.809 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:34:33.817 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:35:45.166 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:35:45.333 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:37:34.562 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:37:34.666 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 08:46:39.992 +03:00 [INF] Incoming request: GET /users
+2026-06-02 08:46:40.106 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:03:33.783 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:03:33.818 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:03:43.785 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:03:43.797 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:04:02.206 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:04:02.210 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:04:26.097 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:04:26.101 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:05:15.599 +03:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json
+2026-06-02 09:05:15.601 +03:00 [INF] Outgoing response: GET /.well-known/appspecific/com.chrome.devtools.json -> 401
+2026-06-02 09:07:37.277 +03:00 [INF] Incoming request: GET /.well-known/appspecific/com.chrome.devtools.json
+2026-06-02 09:07:37.287 +03:00 [INF] Outgoing response: GET /.well-known/appspecific/com.chrome.devtools.json -> 401
+2026-06-02 09:08:11.809 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:08:11.812 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:08:56.888 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:08:56.890 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:13:49.304 +03:00 [INF] Incoming request: POST /auth/login
+2026-06-02 09:13:49.412 +03:00 [INF] Outgoing response: POST /auth/login -> 200
+2026-06-02 09:13:49.455 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:13:49.589 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:17:09.313 +03:00 [INF] Incoming request: GET /auth/login
+2026-06-02 09:17:09.352 +03:00 [INF] Outgoing response: GET /auth/login -> 401
+2026-06-02 09:17:18.714 +03:00 [INF] Incoming request: POST /auth/login
+2026-06-02 09:17:18.804 +03:00 [INF] Outgoing response: POST /auth/login -> 200
+2026-06-02 09:18:00.131 +03:00 [INF] Incoming request: GET /auth/login
+2026-06-02 09:18:00.139 +03:00 [INF] Outgoing response: GET /auth/login -> 401
+2026-06-02 09:18:29.356 +03:00 [INF] Incoming request: GET /auth/login
+2026-06-02 09:18:29.439 +03:00 [INF] Outgoing response: GET /auth/login -> 405
+2026-06-02 09:18:53.378 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:18:53.474 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:19:21.321 +03:00 [INF] Incoming request: POST /auth/login
+2026-06-02 09:19:21.325 +03:00 [INF] Outgoing response: POST /auth/login -> 200
+2026-06-02 09:19:53.493 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:19:53.636 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:17.824 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:17.836 +03:00 [INF] Outgoing response: GET /users -> 401
+2026-06-02 09:23:22.695 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:22.781 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:25.486 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:25.492 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:25.932 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:25.936 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:26.657 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:26.663 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:27.417 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:27.421 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:28.133 +03:00 [INF] Incoming request: GET /users
+2026-06-02 09:23:28.136 +03:00 [INF] Outgoing response: GET /users -> 200
+2026-06-02 09:23:52.104 +03:00 [INF] Incoming request: POST /users
+2026-06-02 09:23:52.353 +03:00 [INF] Outgoing response: POST /users -> 201
